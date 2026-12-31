@@ -80,14 +80,14 @@ The agent was tested using five scenarios:
 
 The agent returns a structured JSON response containing:
 
-\```json
+```json
 {
   "answer": "The candidate matches 2 out of 3 required skills. Git is missing.",
   "match_score": 66.67,
   "sources": [],
   "needs_person": false
 }
-\```
+```
 
 ### Output Fields
 
@@ -114,7 +114,7 @@ The agent returns a structured JSON response containing:
 
 ## 📁 Project Structure
 
-\```text
+```text
 HR-Recruitment-Agent/
 │
 ├── documents/
@@ -123,15 +123,8 @@ HR-Recruitment-Agent/
 ├── starter.ipynb
 │
 └── README.md
-\```
-
-## 👩‍💻 Project Information
-
-- **Project Name:** HR Recruitment Agent
-- **Course:** SDAIA – LLM Applications
-- **Academy:** SDAIA Academy
-- **Purpose:** Demonstrate the use of LLMs, RAG, and custom tools to build an AI-powered recruitment assistant.
+```
 
 ---
 
-*This project was developed for educational purposes as part of the SDAIA LLM Applications course.*
+*This project was developed for educational purposes as part of the SDAIA Building Applications on Large Language Models course.*
